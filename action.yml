@@ -220,7 +220,7 @@ runs:
     # have the value set in individual steps
 
     # now for the terraform parts!
-    - uses: terraform-linters/setup-tflint@v4
+    - uses: terraform-linters/setup-tflint@v5
       name: Setup tflint
       with:
         # while creating this action we want as few changes and complications as
